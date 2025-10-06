@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+:root {
+    --font-main: "Figtree", sans-serif;
+
+    --color-yellow: hsl(47, 88%, 63%);
+    --color-white: hsl(0, 0%, 100%);
+
+    --color-gray-500: hsl(0, 0%, 42%);
+    --color-gray-950: hsl(0, 0%, 7%);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-yellow);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+
+.card {
+    max-width: 375px;
+    background-color: var(--color-white);
+    border-radius: 12px;
+    border: 2px solid black;
+    box-shadow: 10px 10px 0px -1px rgba(0,0,0,1);
+    padding: 20px;
+}
+
+.preview-card-img img {
+    border-radius: 10px;
+}
+
+.text {
+    font-family: "Figtree", sans-serif;
+    font-size: 16px;
+}
+
+.text h3 {
+    max-width: max-content;
+    padding: 5px 7px;
+    margin: 15px 0px;
+    border-radius: 4px;
+    font-weight: 800;
+    background-color: var(--color-yellow);
+}
+
+.text h2 {
+    margin: 15px 0;
+    font-weight: 800;
+}
+
+.text p {
+    color: var(--color-gray-500);
+}
+
+.text .edited {
+    display: flex;
+    align-items: center;
+    padding: 15px 0 10px 0;
+    gap: 5px;
+}
+
+.text .edited img {
+    max-width: 35px;
+}
+
+.text .edited p {
+    color: var(--color-gray-950);
+    font-weight: 800;
+}
